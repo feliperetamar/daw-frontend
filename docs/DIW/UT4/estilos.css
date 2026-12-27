@@ -1,0 +1,38 @@
+/**
+  --oscuro: rgb(87, 87, 87);
+  --medio: rgb(133, 132, 132);
+  --calido: rgb(191, 186, 186);
+  --fondo: rgb(211, 211, 211);
+  --claro: rgb(238, 238, 238);
+  --blanco: rgb(255, 255, 255);
+  --azul: rgb(60, 116, 230);
+**/
+
+a:hover {
+  text-decoration: none;
+}
+
+/* ---------- Estructura Santo Grial ---------- */
+.body {
+  background-color: rgb(211, 211, 211);
+  display: flex;
+  flex-flow: row wrap;
+  align-items: flex-start;
+  column-gap: 25px;
+  row-gap: 25px;
+  padding: 25px;
+}
+.header,
+.footer {
+  flex: 0 1 100%;
+} /* grow shrink basis */
+.izquierda,
+.derecha {
+  flex: 2 1 10%;
+  min-width: 0;
+  margin-top: 25px;
+}
+.santo-grial-cuerpo {
+  flex: 1 1 50%;
+  min-width: 0;
+}
