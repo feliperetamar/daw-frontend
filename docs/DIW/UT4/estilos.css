@@ -12,6 +12,110 @@ a:hover {
   text-decoration: none;
 }
 
+/* ---------- Cabecera ---------- */
+.cabecera {
+  background-color: rgb(133, 132, 132);
+  color: rgb(255, 255, 255);
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  display: block;
+  height: 60px;
+  width: auto;
+}
+
+.cabecera h1 {
+  margin: 0;
+}
+
+.menu {
+  margin-left: auto;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.menu a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+/* ---------- Títulos y sección lateral ---------- */
+h2 {
+  background-color: rgb(60, 116, 230);
+  color: rgb(255, 255, 255);
+  padding: 6px 10px;
+}
+
+.izquierda section {
+  background-color: rgb(238, 238, 238);
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+.izquierda section ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Aside derecha ---------- */
+.derecha {
+  background-color: rgb(238, 238, 238);
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.derecha ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.derecha a {
+  text-decoration: none;
+}
+
+/* ---------- Formulario ---------- */
+.izquierda form {
+  border: 1px solid rgb(87, 87, 87);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.izquierda .campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.izquierda input,
+.izquierda button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
 /* ---------- Estructura Santo Grial ---------- */
 body {
   background-color: rgb(211, 211, 211);
@@ -40,4 +144,63 @@ body > footer {
 main {
   flex: 1 1 50%;
   min-width: 0;
+  background-color: rgb(191, 186, 186);
+  padding: 16px;
+}
+
+/* ---------- Artículos ---------- */
+article > header {
+  background-color: rgb(60, 116, 230);
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  overflow: hidden;
+}
+
+article > header h2 {
+  margin: 0;
+}
+
+article > header p {
+  float: right;
+  clear: both;
+  margin: 0;
+  padding: 6px 10px 0;
+}
+
+article + article {
+  margin-top: 30px;
+}
+
+.contenido {
+  background-color: rgb(255, 255, 255);
+  padding: 12px;
+}
+
+.contenido > :first-child {
+  margin-top: 0;
+}
+
+.contenido ul,
+.contenido ol {
+  padding-left: 2.5em;
+}
+
+.contenido .cita {
+  padding-left: 2.5em;
+}
+
+article > footer {
+  font-size: 0.8em;
+  margin-top: 10px;
+}
+
+article > footer p {
+  margin: 0;
+}
+
+.imagen-articulo {
+  display: block;
+  width: calc(100% / 3);
+  height: auto;
+  margin: 0 0 12px;
 }
