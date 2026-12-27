@@ -13,7 +13,7 @@ a:hover {
 }
 
 /* ---------- Estructura Santo Grial ---------- */
-.body {
+body {
   background-color: rgb(211, 211, 211);
   display: flex;
   flex-flow: row wrap;
@@ -22,17 +22,22 @@ a:hover {
   row-gap: 25px;
   padding: 25px;
 }
-.header,
-.footer {
+body > header,
+body > footer {
   flex: 0 1 100%;
 } /* grow shrink basis */
+.santo-grial-cuerpo {
+  flex: 0 1 100%;
+  display: flex;
+  align-items: stretch;
+  column-gap: 25px;
+}
 .izquierda,
 .derecha {
   flex: 2 1 10%;
   min-width: 0;
-  margin-top: 25px;
 }
-.santo-grial-cuerpo {
+main {
   flex: 1 1 50%;
   min-width: 0;
 }
